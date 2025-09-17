@@ -3,7 +3,12 @@
     "extra": {
       "eas": {
         "projectId": "f21531bf-1780-4f76-bc93-7e69076f08f7"
-      }
+      },"android": {
+      "permissions": ["CAMERA"]
+    }
+    },
+    "android": {
+      "package": "com.hariharanexpo.myexpoapp"
     }
   }
 }
